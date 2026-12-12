@@ -17,7 +17,7 @@ A [Gopeed](https://gopeed.com) extension that resolves Pornhub video pages into 
 
 ### From a git URL (recommended, gives you updates)
 
-1. Gopeed → **Extensions** → paste `https://github.com/<you>/gopeed-extension-pornhub`
+1. Gopeed → **Extensions** → paste `https://github.com/shadow7610z/gopeed-extension-pornhub`
 2. Click **Install**
 
 Android: same flow. Extensions installed this way update when the repo is updated.
