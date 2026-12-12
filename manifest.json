@@ -1,0 +1,48 @@
+{
+  "name": "pornhub-downloader",
+  "author": "venice",
+  "title": "Pornhub Downloader",
+  "description": "Resolve Pornhub videos into every available quality so you can pick which one to download.",
+  "icon": "icon.png",
+  "version": "1.0.0",
+  "homepage": "",
+  "repository": { "url": "https://github.com/shadow7610z/gopeed-extension-pornhub" },
+  "scripts": [
+    {
+      "event": "onResolve",
+      "match": {
+        "urls": [
+          "*://*.pornhub.com/view_video.php*",
+          "*://*.pornhub.com/video/show*",
+          "*://*.pornhub.com/embed/*",
+          "*://*.pornhub.org/view_video.php*",
+          "*://*.pornhub.org/video/show*",
+          "*://*.pornhub.org/embed/*"
+        ]
+      },
+      "entry": "index.js"
+    }
+  ],
+  "settings": [
+    {
+      "name": "cookie",
+      "title": "Cookie (optional)",
+      "description": "Paste your logged-in cookie string for premium/private videos. Age-gate cookies are added automatically.",
+      "type": "string",
+      "value": ""
+    },
+    {
+      "name": "ua",
+      "title": "User-Agent",
+      "type": "string",
+      "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    },
+    {
+      "name": "includeHls",
+      "title": "Include HLS (m3u8) variants",
+      "description": "Enable if you want adaptive streams too. MP4 direct links are always listed first.",
+      "type": "boolean",
+      "value": true
+    }
+  ]
+}
