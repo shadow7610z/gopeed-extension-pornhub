@@ -2,10 +2,8 @@
   "name": "pornhub",
   "author": "venice",
   "title": "Pornhub Downloader",
-  "description": "Resolves Pornhub video, embed and share links into a direct MP4 at any available quality. Paste a link, pick a quality in settings.",
-  "icon": "",
-  "version": "1.0.0",
-  "homepage": "",
+  "description": "Resolves Pornhub video and embed links into a direct file at any available quality. Paste a link, pick a quality in settings.",
+  "version": "1.1.0",
   "repository": {
     "url": ""
   },
@@ -14,9 +12,7 @@
       "event": "onResolve",
       "match": {
         "urls": [
-          "*://*.pornhub.com/view_video.php*",
-          "*://*.pornhub.com/view_video*",
-          "*://*.pornhub.com/embed/*"
+          "*://*.pornhub.com/*"
         ]
       },
       "entry": "index.js"
@@ -51,7 +47,7 @@
     {
       "name": "cookie",
       "title": "Cookie (optional)",
-      "description": "Only needed for premium/logged-in-only videos or geo-restricted content. Copy the full Cookie header from your browser dev tools.",
+      "description": "Needed for premium, age-gated or geo-blocked videos. Copy the whole Cookie header from your browser dev tools.",
       "type": "string",
       "value": ""
     },
@@ -61,6 +57,13 @@
       "description": "HTTP User-Agent header",
       "type": "string",
       "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    },
+    {
+      "name": "debug",
+      "title": "Debug logging",
+      "description": "Write resolver details to extension.log",
+      "type": "boolean",
+      "value": false
     }
   ]
 }
